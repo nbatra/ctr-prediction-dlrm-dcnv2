@@ -6,8 +6,6 @@
 [![Jupyter](https://img.shields.io/badge/Jupyter-Notebook-F37626?logo=jupyter&logoColor=white)](https://jupyter.org)
 [![License](https://img.shields.io/badge/License-Educational-green)](LICENSE)
 
-**Keywords:** `Click-Through Rate` `CTR Prediction` `DLRM` `DCN-v2` `Deep & Cross Network` `Feature Interactions` `Embedding Tables` `XGBoost` `Criteo Dataset` `Online Advertising` `Binary Classification` `Dot Product Interactions` `Cross Network` `Higher-Order Features` `Production ML` `Recommendation Systems`
-
 > Developed and trained entirely on a MacBook M4 Max (64GB RAM, MPS acceleration). Training all three models end-to-end on 36.7 million rows takes approximately 3 hours. The compute constraint forced the same trade-offs production teams face: embedding dimensions, batch sizes, and model complexity must balance quality against memory and latency budgets.
 
 ## What This Project Is
@@ -225,3 +223,10 @@ Built by **Nipun Batra**
 ## License
 
 This project is released for educational and portfolio purposes. The Criteo dataset is provided by [Criteo Labs](https://ailab.criteo.com/download-criteo-1tb-click-logs-dataset/) under their own terms of use.
+
+<details>
+<summary>Keywords</summary>
+
+Click-Through Rate, CTR Prediction, DLRM, Deep Learning Recommendation Model, DCN-v2, Deep & Cross Network, Feature Interactions, Embedding Tables, XGBoost, Criteo Dataset, Online Advertising, Binary Classification, Dot Product Interactions, Cross Network, Higher-Order Features, Production ML, Recommendation Systems, AUC-ROC, LogLoss, Calibration, Platt Scaling, Ad Tech, Programmatic Advertising, Real-Time Bidding, Sparse Features, Dense Features, Model Ensemble, PyTorch, Gradient Boosting
+
+</details>
